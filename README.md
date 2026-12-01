@@ -10,9 +10,9 @@ A Spring Boot microservices learning project focused on exploring service discov
 
 
 
-\- Java
+\- Java (jdk17)
 
-\- Spring Boot
+\- Spring Boot (v4.2.0)
 
 \- Spring Cloud
 
